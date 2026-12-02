@@ -11,6 +11,7 @@ $ python3 tools/validate.py
 [PASS] 每个栏目 3 个备选名 —— 全部为 3 个
 [PASS] 每个备选名都有自查记录 —— 共 18 个备选名
 [PASS] 备选名不含禁用词 —— 无命中
+[PASS] 备选名均为 2–6 个汉字 —— 全部合规
 OVERALL: PASS
 ```
 
