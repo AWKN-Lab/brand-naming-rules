@@ -1,0 +1,80 @@
+# 【S1-BRAND-013】栏目与产品命名规则 · 数据文件
+# 全部为虚构品牌资产，不使用任何真实企业名称。
+
+forbidden_words:
+  - 全球第一
+  - 行业领先
+  - 国家认证
+  - 官方指定
+  - 最高级
+  - 顶级
+  - 万能
+  - 立刻见效
+  - 稳赚
+  - 包赔
+  - 第一品牌
+  - 独家秘方
+  - 权威认证
+  - 零风险
+  - 永久免费
+  - 全网最低
+  - 火速
+  - 爆款
+  - 神器
+  - 震撼来袭
+
+naming_principles:
+  - 名称不超过 8 个汉字，避免生僻字与中英混排
+  - 不使用禁用词清单中的任何词
+  - 不与现有 6 个栏目名或产品线重名
+  - 能望文生义，见名知用途
+
+columns:
+  - column: 会员数据中台
+    candidates:
+      - name: 会员档案库
+        self_check: {forbidden: pass, length: 5, unique: pass, readable: pass}
+      - name: 企员数据舱
+        self_check: {forbidden: pass, length: 5, unique: pass, readable: pass}
+      - name: 一企一档
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+  - column: 知识库与 SOP 工作台
+    candidates:
+      - name: 方法库
+        self_check: {forbidden: pass, length: 3, unique: pass, readable: pass}
+      - name: 做事手册
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 流程坊
+        self_check: {forbidden: pass, length: 3, unique: pass, readable: pass}
+  - column: 资源对接与商机流转
+    candidates:
+      - name: 商机走廊
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 供需桥
+        self_check: {forbidden: pass, length: 3, unique: pass, readable: pass}
+      - name: 对接台
+        self_check: {forbidden: pass, length: 3, unique: pass, readable: pass}
+  - column: 招商业务员工作台
+    candidates:
+      - name: 招商助手
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 线索工作桌
+        self_check: {forbidden: pass, length: 5, unique: pass, readable: pass}
+      - name: 洽谈面板
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+  - column: 微信小程序会员端
+    candidates:
+      - name: 会员口袋
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 随身会员
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 会员小站
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+  - column: 管理驾驶舱
+    candidates:
+      - name: 经营一览
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 数据看板
+        self_check: {forbidden: pass, length: 4, unique: pass, readable: pass}
+      - name: 决策台
+        self_check: {forbidden: pass, length: 3, unique: pass, readable: pass}
