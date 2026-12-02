@@ -27,6 +27,9 @@ checks.append(("每个备选名都有自查记录", self_check_ok, f"共 {len(na
 hit = [n for n in names if any(w in n for w in forbidden)]
 checks.append(("备选名不含禁用词", not hit, "无命中" if not hit else f"命中：{hit}"))
 
+bad_len = [n for n in names if not (2 <= len(n) <= 6)]
+checks.append(("备选名均为 2–6 个汉字", not bad_len, "全部合规" if not bad_len else f"越界：{bad_len}"))
+
 all_pass = True
 for label, ok, detail in checks:
     print(f"[{'PASS' if ok else 'FAIL'}] {label} —— {detail}")
